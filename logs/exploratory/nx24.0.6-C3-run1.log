@@ -1,0 +1,80 @@
+
+ NX   Running target package for 2 projects:
+
+- com.example.repro:lib-1
+- com.example.repro:lib-2
+
+
+
+> nx run com.example.repro:lib-1:package
+
+[2m> [22m./mvnw -nsu -pl com.example.repro:lib-1 dev.nx.maven:nx-maven-plugin:apply jar:jar@default-jar dev.nx.maven:nx-maven-plugin:record
+
+Picked up JAVA_TOOL_OPTIONS: -Duser.home=<repro>/fakehome
+[INFO] Scanning for projects...
+[INFO] Loaded 24777 auto-discovered prefixes for remote repository central (prefixes-central.txt)
+[INFO] 
+[INFO] ----------------------< com.example.repro:lib-1 >-----------------------
+[INFO] Building lib-1 1.0.0-SNAPSHOT
+[INFO]   from pom.xml
+[INFO] --------------------------------[ jar ]---------------------------------
+[INFO] 
+[INFO] --- nx:0.0.21:apply (default-cli) @ lib-1 ---
+[INFO] Applying build state to 4 projects...
+[INFO] Build state application completed (took 22ms)
+[INFO] 
+[INFO] --- jar:3.4.2:jar (default-jar) @ lib-1 ---
+[INFO] 
+[INFO] --- nx:0.0.21:record (default-cli) @ lib-1 ---
+[INFO] Recording build state for project: lib-1
+[INFO] ------------------------------------------------------------------------
+[INFO] BUILD SUCCESS
+[INFO] ------------------------------------------------------------------------
+[INFO] Total time:  0.419 s
+[INFO] Finished at: 2026-12-06T18:09:14+01:00
+[INFO] ------------------------------------------------------------------------
+
+> nx run com.example.repro:lib-2:package
+
+[2m> [22m./mvnw -nsu -pl com.example.repro:lib-2 dev.nx.maven:nx-maven-plugin:apply jar:jar@default-jar dev.nx.maven:nx-maven-plugin:record
+
+Picked up JAVA_TOOL_OPTIONS: -Duser.home=<repro>/fakehome
+[INFO] Scanning for projects...
+[INFO] Loaded 24777 auto-discovered prefixes for remote repository central (prefixes-central.txt)
+[INFO] 
+[INFO] ----------------------< com.example.repro:lib-2 >-----------------------
+[INFO] Building lib-2 1.0.0-SNAPSHOT
+[INFO]   from pom.xml
+[INFO] --------------------------------[ jar ]---------------------------------
+[INFO] 
+[INFO] --- nx:0.0.21:apply (default-cli) @ lib-2 ---
+[INFO] Applying build state to 4 projects...
+[INFO] Build state application completed (took 30ms)
+[INFO] 
+[INFO] --- jar:3.4.2:jar (default-jar) @ lib-2 ---
+[INFO] 
+[INFO] --- nx:0.0.21:record (default-cli) @ lib-2 ---
+[INFO] Recording build state for project: lib-2
+[INFO] ------------------------------------------------------------------------
+[INFO] BUILD SUCCESS
+[INFO] ------------------------------------------------------------------------
+[INFO] Total time:  0.415 s
+[INFO] Finished at: 2026-12-06T18:09:14+01:00
+[INFO] ------------------------------------------------------------------------
+
+
+
+ NX   Successfully ran target package for 2 projects
+
+
+
+ NX   Nx detected a flaky task
+
+  com.example.repro:lib-1:package
+
+Flaky tasks can disrupt your CI pipeline. Automatically retry them with Nx Cloud. Learn more at https://nx.dev/ci/features/flaky-tasks
+
+  Run duration:      1.5s
+  Cache:             Skipped (--skip-nx-cache)
+  Critical path:     1.5s (1 task)
+  Recoverable time:  <1ms

@@ -1,0 +1,113 @@
+
+ NX   Running target package for 2 projects:
+
+- com.example.repro:lib-1
+- com.example.repro:lib-2
+
+
+
+ NX   Running 2 tasks with @nx/maven:maven
+
+[INFO] 🚀 Starting Nx Maven batch execution (2 tasks)
+[Thread-0] INFO org.eclipse.aether.internal.impl.filter.PrefixesRemoteRepositoryFilterSource - Loaded 24777 auto-discovered prefixes for remote repository central (prefixes-central.txt)
+[Thread-0] INFO org.apache.maven.cli.event.ExecutionEventLogger - 
+[Thread-0] INFO org.apache.maven.cli.event.ExecutionEventLogger - ----------------------< com.example.repro:lib-1 >-----------------------
+[Thread-0] INFO org.apache.maven.cli.event.ExecutionEventLogger - Building lib-1 1.0.0-SNAPSHOT
+[Thread-0] INFO org.apache.maven.cli.event.ExecutionEventLogger -   from pom.xml
+[Thread-0] INFO org.apache.maven.cli.event.ExecutionEventLogger - --------------------------------[ jar ]---------------------------------
+[Thread-0] INFO org.apache.maven.cli.event.ExecutionEventLogger - 
+[Thread-0] INFO org.apache.maven.cli.event.ExecutionEventLogger - --- jar:3.4.2:jar (default-jar) @ lib-1 ---
+[Thread-0] INFO org.codehaus.plexus.archiver.jar.JarArchiver - Building jar: <repro>/lib-1/target/lib-1-1.0.0-SNAPSHOT.jar
+[Thread-1] INFO org.apache.maven.cli.event.ExecutionEventLogger - 
+[Thread-1] INFO org.apache.maven.cli.event.ExecutionEventLogger - ----------------------< com.example.repro:lib-2 >-----------------------
+[Thread-1] INFO org.apache.maven.cli.event.ExecutionEventLogger - Building lib-2 1.0.0-SNAPSHOT
+[Thread-1] INFO org.apache.maven.cli.event.ExecutionEventLogger -   from pom.xml
+[Thread-1] INFO org.apache.maven.cli.event.ExecutionEventLogger - --------------------------------[ jar ]---------------------------------
+NX_RESULT:{"task":"com.example.repro:lib-1:package","result":{"success":true,"status":"success","terminalOutput":"[Thread-0] INFO org.eclipse.aether.internal.impl.filter.PrefixesRemoteRepositoryFilterSource - Loaded 24777 auto-discovered prefixes for remote repository central (prefixes-central.txt)\n[Thread-0] INFO org.apache.maven.cli.event.ExecutionEventLogger - \n[Thread-0] INFO org.apache.maven.cli.event.ExecutionEventLogger - ----------------------\u003c com.example.repro:lib-1 \u003e-----------------------\n[Thread-0] INFO org.apache.maven.cli.event.ExecutionEventLogger - Building lib-1 1.0.0-SNAPSHOT\n[Thread-0] INFO org.apache.maven.cli.event.ExecutionEventLogger -   from pom.xml\n[Thread-0] INFO org.apache.maven.cli.event.ExecutionEventLogger - --------------------------------[ jar ]---------------------------------\n[Thread-0] INFO org.apache.maven.cli.event.ExecutionEventLogger - \n[Thread-0] INFO org.apache.maven.cli.event.ExecutionEventLogger - --- jar:3.4.2:jar (default-jar) @ lib-1 ---\n[Thread-0] INFO org.codehaus.plexus.archiver.jar.JarArchiver - Building jar: <repro>/lib-1/target/lib-1-1.0.0-SNAPSHOT.jar\n","startTime":1796576961523,"endTime":1796576961978}}
+[Thread-1] INFO org.apache.maven.cli.event.ExecutionEventLogger - 
+[Thread-1] INFO org.apache.maven.cli.event.ExecutionEventLogger - --- jar:3.4.2:jar (default-jar) @ lib-2 ---
+[Thread-1] INFO org.codehaus.plexus.archiver.jar.JarArchiver - Building jar: <repro>/lib-2/target/lib-2-1.0.0-SNAPSHOT.jar
+
+> nx run com.example.repro:lib-2:package
+
+[Thread-1] INFO org.apache.maven.cli.event.ExecutionEventLogger - 
+[Thread-1] INFO org.apache.maven.cli.event.ExecutionEventLogger - ----------------------< com.example.repro:lib-2 >-----------------------
+[Thread-1] INFO org.apache.maven.cli.event.ExecutionEventLogger - Building lib-2 1.0.0-SNAPSHOT
+[Thread-1] INFO org.apache.maven.cli.event.ExecutionEventLogger -   from pom.xml
+[Thread-1] INFO org.apache.maven.cli.event.ExecutionEventLogger - --------------------------------[ jar ]---------------------------------
+NX_RESULT:{"task":"com.example.repro:lib-1:package","result":{"success":true,"status":"success","terminalOutput":"[Thread-0] INFO org.eclipse.aether.internal.impl.filter.PrefixesRemoteRepositoryFilterSource - Loaded 24777 auto-discovered prefixes for remote repository central (prefixes-central.txt)\n[Thread-0] INFO org.apache.maven.cli.event.ExecutionEventLogger - \n[Thread-0] INFO org.apache.maven.cli.event.ExecutionEventLogger - ----------------------\u003c com.example.repro:lib-1 \u003e-----------------------\n[Thread-0] INFO org.apache.maven.cli.event.ExecutionEventLogger - Building lib-1 1.0.0-SNAPSHOT\n[Thread-0] INFO org.apache.maven.cli.event.ExecutionEventLogger -   from pom.xml\n[Thread-0] INFO org.apache.maven.cli.event.ExecutionEventLogger - --------------------------------[ jar ]---------------------------------\n[Thread-0] INFO org.apache.maven.cli.event.ExecutionEventLogger - \n[Thread-0] INFO org.apache.maven.cli.event.ExecutionEventLogger - --- jar:3.4.2:jar (default-jar) @ lib-1 ---\n[Thread-0] INFO org.codehaus.plexus.archiver.jar.JarArchiver - Building jar: <repro>/lib-1/target/lib-1-1.0.0-SNAPSHOT.jar\n","startTime":1796576961523,"endTime":1796576961978}}
+[Thread-1] INFO org.apache.maven.cli.event.ExecutionEventLogger - 
+[Thread-1] INFO org.apache.maven.cli.event.ExecutionEventLogger - --- jar:3.4.2:jar (default-jar) @ lib-2 ---
+[Thread-1] INFO org.codehaus.plexus.archiver.jar.JarArchiver - Building jar: <repro>/lib-2/target/lib-2-1.0.0-SNAPSHOT.jar
+[INFO] Nx Maven Summary
+[INFO]   Succeeded: 2
+[INFO]   Failed:    0
+[INFO]   Skipped:   0
+[INFO]   Total:     2
+[INFO]   Duration:  1.273s
+
+> nx run com.example.repro:lib-1:package
+
+[INFO] 🚀 Starting Nx Maven batch execution (1 tasks)
+[Thread-0] INFO org.eclipse.aether.internal.impl.filter.PrefixesRemoteRepositoryFilterSource - Loaded 24777 auto-discovered prefixes for remote repository central (prefixes-central.txt)
+[Thread-0] INFO org.apache.maven.cli.event.ExecutionEventLogger - 
+[Thread-0] INFO org.apache.maven.cli.event.ExecutionEventLogger - ----------------------< com.example.repro:lib-1 >-----------------------
+[Thread-0] INFO org.apache.maven.cli.event.ExecutionEventLogger - Building lib-1 1.0.0-SNAPSHOT
+[Thread-0] INFO org.apache.maven.cli.event.ExecutionEventLogger -   from pom.xml
+[Thread-0] INFO org.apache.maven.cli.event.ExecutionEventLogger - --------------------------------[ jar ]---------------------------------
+[Thread-0] INFO org.apache.maven.cli.event.ExecutionEventLogger - 
+[Thread-0] INFO org.apache.maven.cli.event.ExecutionEventLogger - --- jar:3.4.2:jar (default-jar) @ lib-1 ---
+ERROR: Failed to execute goal org.apache.maven.plugins:maven-jar-plugin:3.4.2:jar (default-jar) on project lib-1: You have to use a classifier to attach supplemental artifacts to the project instead of replacing them.
+[ERROR] Task com.example.repro:lib-1:package FAILED with exit code: 1 (484ms)
+
+> nx run com.example.repro:lib-1:package
+
+[Thread-0] INFO org.eclipse.aether.internal.impl.filter.PrefixesRemoteRepositoryFilterSource - Loaded 24777 auto-discovered prefixes for remote repository central (prefixes-central.txt)
+[Thread-0] INFO org.apache.maven.cli.event.ExecutionEventLogger - 
+[Thread-0] INFO org.apache.maven.cli.event.ExecutionEventLogger - ----------------------< com.example.repro:lib-1 >-----------------------
+[Thread-0] INFO org.apache.maven.cli.event.ExecutionEventLogger - Building lib-1 1.0.0-SNAPSHOT
+[Thread-0] INFO org.apache.maven.cli.event.ExecutionEventLogger -   from pom.xml
+[Thread-0] INFO org.apache.maven.cli.event.ExecutionEventLogger - --------------------------------[ jar ]---------------------------------
+[Thread-0] INFO org.apache.maven.cli.event.ExecutionEventLogger - 
+[Thread-0] INFO org.apache.maven.cli.event.ExecutionEventLogger - --- jar:3.4.2:jar (default-jar) @ lib-1 ---
+ERROR: Failed to execute goal org.apache.maven.plugins:maven-jar-plugin:3.4.2:jar (default-jar) on project lib-1: You have to use a classifier to attach supplemental artifacts to the project instead of replacing them.
+[INFO] 
+[INFO] ════════════════════════════════════════════════════════════════════════════════
+[INFO] ❌ FAILED TASKS
+[INFO] ════════════════════════════════════════════════════════════════════════════════
+[INFO] com.example.repro:lib-1:package
+[INFO] ════════════════════════════════════════════════════════════════════════════════
+[INFO] 
+[INFO] Nx Maven Summary
+[INFO]   Succeeded: 0
+[INFO]   Failed:    1
+[INFO]   Skipped:   0
+[INFO]   Total:     1
+[INFO]   Duration:  1.339s
+[Maven Batch] Process exited with code 1. Stderr output:
+Picked up JAVA_TOOL_OPTIONS: -Duser.home=<repro>/fakehome
+
+[Maven Batch] Failed task outputs:
+[Thread-0] INFO org.eclipse.aether.internal.impl.filter.PrefixesRemoteRepositoryFilterSource - Loaded 24777 auto-discovered prefixes for remote repository central (prefixes-central.txt)
+[Thread-0] INFO org.apache.maven.cli.event.ExecutionEventLogger - 
+[Thread-0] INFO org.apache.maven.cli.event.ExecutionEventLogger - ----------------------< com.example.repro:lib-1 >-----------------------
+[Thread-0] INFO org.apache.maven.cli.event.ExecutionEventLogger - Building lib-1 1.0.0-SNAPSHOT
+[Thread-0] INFO org.apache.maven.cli.event.ExecutionEventLogger -   from pom.xml
+[Thread-0] INFO org.apache.maven.cli.event.ExecutionEventLogger - --------------------------------[ jar ]---------------------------------
+[Thread-0] INFO org.apache.maven.cli.event.ExecutionEventLogger - 
+[Thread-0] INFO org.apache.maven.cli.event.ExecutionEventLogger - --- jar:3.4.2:jar (default-jar) @ lib-1 ---
+ERROR: Failed to execute goal org.apache.maven.plugins:maven-jar-plugin:3.4.2:jar (default-jar) on project lib-1: You have to use a classifier to attach supplemental artifacts to the project instead of replacing them.
+
+
+
+
+ NX   Running target package for 2 projects failed
+
+Failed tasks:
+
+- com.example.repro:lib-1:package
+
+  Run duration:      2.2s
+  Cache:             Skipped (--skip-nx-cache)
+  Critical path:     953ms (2 tasks)
+  Recoverable time:  <1ms

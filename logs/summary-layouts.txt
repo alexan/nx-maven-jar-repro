@@ -1,0 +1,12 @@
+layoutA A1 run1 exit=0 jvms=22 jar-err=0 inst-err=0
+layoutA P1 run1 exit=1 jvms=1 jar-err=1 inst-err=0
+layoutA A1 run2 exit=0 jvms=16 jar-err=0 inst-err=0
+layoutA P1 run2 exit=1 jvms=1 jar-err=1 inst-err=0
+layoutA A1 run3 exit=0 jvms=20 jar-err=0 inst-err=0
+layoutA P1 run3 exit=1 jvms=1 jar-err=1 inst-err=0
+layoutB A1 run1 exit=0 jvms=21 jar-err=0 inst-err=0
+layoutB P1 run1 exit=1 jvms=1 jar-err=1 inst-err=0
+layoutB A1 run2 exit=1 jvms=2 jar-err=1 inst-err=0
+layoutB P1 run2 exit=1 jvms=1 jar-err=1 inst-err=0
+layoutB A1 run3 exit=1 jvms=2 jar-err=1 inst-err=0
+layoutB P1 run3 exit=1 jvms=1 jar-err=1 inst-err=0

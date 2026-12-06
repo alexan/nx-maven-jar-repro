@@ -1,0 +1,68 @@
+
+> nx run com.example.repro:lib-1:package
+
+[INFO] 🚀 Starting Nx Maven batch execution (1 tasks)
+[Thread-0] INFO org.eclipse.aether.internal.impl.filter.PrefixesRemoteRepositoryFilterSource - Loaded 24777 auto-discovered prefixes for remote repository central (prefixes-central.txt)
+[Thread-0] INFO org.apache.maven.cli.event.ExecutionEventLogger - 
+[Thread-0] INFO org.apache.maven.cli.event.ExecutionEventLogger - ----------------------< com.example.repro:lib-1 >-----------------------
+[Thread-0] INFO org.apache.maven.cli.event.ExecutionEventLogger - Building lib-1 1.0.0-SNAPSHOT
+[Thread-0] INFO org.apache.maven.cli.event.ExecutionEventLogger -   from pom.xml
+[Thread-0] INFO org.apache.maven.cli.event.ExecutionEventLogger - --------------------------------[ jar ]---------------------------------
+[Thread-0] INFO org.apache.maven.cli.event.ExecutionEventLogger - 
+[Thread-0] INFO org.apache.maven.cli.event.ExecutionEventLogger - --- jar:3.4.2:jar (default-jar) @ lib-1 ---
+ERROR: Failed to execute goal org.apache.maven.plugins:maven-jar-plugin:3.4.2:jar (default-jar) on project lib-1: You have to use a classifier to attach supplemental artifacts to the project instead of replacing them.
+[ERROR] Task com.example.repro:lib-1:package FAILED with exit code: 1 (257ms)
+
+> nx run com.example.repro:lib-1:package
+
+[Thread-0] INFO org.eclipse.aether.internal.impl.filter.PrefixesRemoteRepositoryFilterSource - Loaded 24777 auto-discovered prefixes for remote repository central (prefixes-central.txt)
+[Thread-0] INFO org.apache.maven.cli.event.ExecutionEventLogger - 
+[Thread-0] INFO org.apache.maven.cli.event.ExecutionEventLogger - ----------------------< com.example.repro:lib-1 >-----------------------
+[Thread-0] INFO org.apache.maven.cli.event.ExecutionEventLogger - Building lib-1 1.0.0-SNAPSHOT
+[Thread-0] INFO org.apache.maven.cli.event.ExecutionEventLogger -   from pom.xml
+[Thread-0] INFO org.apache.maven.cli.event.ExecutionEventLogger - --------------------------------[ jar ]---------------------------------
+[Thread-0] INFO org.apache.maven.cli.event.ExecutionEventLogger - 
+[Thread-0] INFO org.apache.maven.cli.event.ExecutionEventLogger - --- jar:3.4.2:jar (default-jar) @ lib-1 ---
+ERROR: Failed to execute goal org.apache.maven.plugins:maven-jar-plugin:3.4.2:jar (default-jar) on project lib-1: You have to use a classifier to attach supplemental artifacts to the project instead of replacing them.
+[INFO] 
+[INFO] ════════════════════════════════════════════════════════════════════════════════
+[INFO] ❌ FAILED TASKS
+[INFO] ════════════════════════════════════════════════════════════════════════════════
+[INFO] com.example.repro:lib-1:package
+[INFO] ════════════════════════════════════════════════════════════════════════════════
+[INFO] 
+[INFO] Nx Maven Summary
+[INFO]   Succeeded: 0
+[INFO]   Failed:    1
+[INFO]   Skipped:   0
+[INFO]   Total:     1
+[INFO]   Duration:  835ms
+[Maven Batch] Process exited with code 1. Stderr output:
+Picked up JAVA_TOOL_OPTIONS: -Duser.home=<repro>/fakehome
+
+[Maven Batch] Failed task outputs:
+[Thread-0] INFO org.eclipse.aether.internal.impl.filter.PrefixesRemoteRepositoryFilterSource - Loaded 24777 auto-discovered prefixes for remote repository central (prefixes-central.txt)
+[Thread-0] INFO org.apache.maven.cli.event.ExecutionEventLogger - 
+[Thread-0] INFO org.apache.maven.cli.event.ExecutionEventLogger - ----------------------< com.example.repro:lib-1 >-----------------------
+[Thread-0] INFO org.apache.maven.cli.event.ExecutionEventLogger - Building lib-1 1.0.0-SNAPSHOT
+[Thread-0] INFO org.apache.maven.cli.event.ExecutionEventLogger -   from pom.xml
+[Thread-0] INFO org.apache.maven.cli.event.ExecutionEventLogger - --------------------------------[ jar ]---------------------------------
+[Thread-0] INFO org.apache.maven.cli.event.ExecutionEventLogger - 
+[Thread-0] INFO org.apache.maven.cli.event.ExecutionEventLogger - --- jar:3.4.2:jar (default-jar) @ lib-1 ---
+ERROR: Failed to execute goal org.apache.maven.plugins:maven-jar-plugin:3.4.2:jar (default-jar) on project lib-1: You have to use a classifier to attach supplemental artifacts to the project instead of replacing them.
+
+
+
+
+ NX   Running target package for project com.example.repro:lib-1 failed
+
+Failed tasks:
+
+- com.example.repro:lib-1:package
+
+Hint: run the command with --verbose for more details.
+
+  Run duration:      263ms
+  Cache:             Skipped (--skip-nx-cache)
+  Critical path:     257ms (1 task)
+  Recoverable time:  <1ms

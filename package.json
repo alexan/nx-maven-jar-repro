@@ -1,0 +1,9 @@
+{
+  "name": "nx-maven-jar-repro",
+  "version": "0.0.0",
+  "private": true,
+  "devDependencies": {
+    "@nx/maven": "24.0.6",
+    "nx": "24.0.6"
+  }
+}
